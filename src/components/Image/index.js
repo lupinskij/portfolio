@@ -1,21 +1,59 @@
-import NextImage from 'next/image'
+import NextImage, { getImageProps } from 'next/image'
+import { SimpleImg } from 'react-simple-img'
 
-export default function Image({ image, alt, ...props }) {
+export default function Image({
+  image,
+  alt,
+  loading,
+  sizes = '100vw',
+  placeholder = true,
+  style,
+  ...props
+}) {
   if (typeof image === 'string') {
-    return <img src={image} alt={alt} {...props} />
+    return (
+      <img src={image} alt={alt} loading={loading} style={style} {...props} />
+    )
   }
 
+  if (loading === 'eager') {
+    return (
+      <NextImage
+        src={image}
+        alt={alt}
+        loading={loading}
+        sizes={sizes}
+        {...props}
+        style={{ display: 'block', width: '100%', height: 'auto', ...style }}
+      />
+    )
+  }
+
+  const {
+    props: { src, srcSet, width, height },
+  } = getImageProps({ src: image, alt, sizes })
+  const preview =
+    placeholder === true ? image.blurDataURL || '#f0f2f3' : placeholder
+
   return (
-    <NextImage
-      src={image}
-      alt={alt}
-      sizes="100vw"
+    <SimpleImg
       {...props}
-      style={{
+      alt={alt}
+      src={src}
+      srcSet={srcSet}
+      sizes={sizes}
+      width={width}
+      height={height}
+      applyAspectRatio
+      placeholder={preview}
+      animationDuration={1}
+      imgStyle={{
         display: 'block',
+        position: 'absolute',
+        inset: 0,
         width: '100%',
-        height: 'auto',
-        ...props.style,
+        height: '100%',
+        ...style,
       }}
     />
   )
