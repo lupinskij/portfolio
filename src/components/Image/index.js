@@ -33,7 +33,7 @@ export default function Image({
     props: { src, srcSet, width, height },
   } = getImageProps({ src: image, alt, sizes })
   const preview =
-    placeholder === true ? image.blurDataURL || '#f0f2f3' : placeholder
+    placeholder === true ? image.blurDataURL || '#EBEBEB' : placeholder
 
   return (
     <SimpleImg
@@ -46,7 +46,7 @@ export default function Image({
       height={height}
       applyAspectRatio
       placeholder={preview}
-      animationDuration={1}
+      animationDuration={0.8}
       imgStyle={{
         display: 'block',
         position: 'absolute',
