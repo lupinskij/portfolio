@@ -17,4 +17,4 @@ npm run dev
 
 ## Production
 
-`npm run dev`
+`npm run build`
