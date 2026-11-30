@@ -33,16 +33,23 @@ const IndexPage = () => {
     <Layout>
       <SEO
         title="Jeff Lupinski — Digital Designer"
+        canonical="https://jefflupinski.com/"
+        shareImage={{
+          url: 'https://jefflupinski.com/og_image.png',
+          width: '1200',
+          height: '630',
+          alt: 'Jeff Lupinski. Designer and Art Director. Elevating brands through design shaped by quality and rigor.',
+        }}
         keywords={[
           `Jeff Lupinski`,
           `Designer`,
           `Colorado`,
-          `UX`,
-          `UI`,
-          `Digital Products`,
-          `Digital Experiences`,
-          `Interfaces`,
-          `Interaction`,
+          `UX Designer`,
+          `UI Designer`,
+          `Digital Product Design`,
+          `Digital Experience Design`,
+          `Interface Design`,
+          `Interaction Design`,
           `Design Direction`,
           `Art Direction`,
           `Creative Direction`,
