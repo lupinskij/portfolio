@@ -104,8 +104,9 @@ ul {
 a {
   text-decoration: none;
 
-  &:focus {
-    outline: dotted 1px $black;
+  &:focus-visible {
+    outline: 2px dotted currentColor;
+    outline-offset: 4px;
   }
 }
 

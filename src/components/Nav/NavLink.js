@@ -1,45 +1,52 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import styled from 'styled-components'
+import { useReducedMotion } from 'framer-motion'
 import { animated, useSpring } from '@react-spring/web'
 
-const StyledNavLink = styled.div`
+const StyledNavLink = styled.a`
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
   position: relative;
 `
 
 const Line = styled(animated.span)`
-  background: rgba(0, 0, 0, 0.4);
-  bottom: -3px;
+  background: currentColor;
+  bottom: calc(50% - 0.7rem);
   display: block;
   height: 0.085rem;
   position: absolute;
   transform-origin: ${({ $lineWidth }) => ($lineWidth > 0 ? 'right' : 'left')};
-  transition: background 150ms cubic-bezier(0.39, 0.58, 0.57, 1);
   width: 100%;
-  will-change: transform;
 `
 
 function NavLink({ children, id, lineWidth = 0 }) {
+  const reducedMotion = useReducedMotion()
   const props = useSpring({
+    immediate: Boolean(reducedMotion),
     transform: `matrix(${lineWidth / 100}, 0, 0, 1, 0, 0)`,
   })
 
-  function handleClick() {
-    let to = document.getElementById(id)
-    if (to) {
-      to = to.offsetTop + window.innerHeight
-    }
+  function handleClick(event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+
+    const target = document.getElementById(id)
+    if (!target || reducedMotion) return
+
+    event.preventDefault()
     window.scrollTo({
       behavior: 'smooth',
       left: 0,
-      top: to,
+      top: target.offsetTop + window.innerHeight,
     })
   }
 
   return (
-    <StyledNavLink onClick={handleClick}>
+    <StyledNavLink href={`#${id}`} onClick={handleClick}>
       {children}
-      <Line $lineWidth={lineWidth} style={props} />
+      <Line aria-hidden="true" $lineWidth={lineWidth} style={props} />
     </StyledNavLink>
   )
 }

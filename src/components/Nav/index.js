@@ -15,13 +15,10 @@ const NavContainer = styled.div`
 `
 
 const LinkItem = styled.li`
-  bottom: -2px;
-  color: rgba(0, 0, 0, 0.4);
-  cursor: pointer;
+  color: rgba(0, 0, 0, 0.65);
   font-weight: 500;
   letter-spacing: 0.02em;
   margin-left: 4em;
-  padding-bottom: 4px;
   position: relative;
   transition: color 150ms cubic-bezier(0.39, 0.58, 0.57, 1);
   user-select: none;
@@ -31,12 +28,9 @@ const LinkItem = styled.li`
     margin-left: 0;
   }
 
-  &:hover {
-    color: rgba(0, 0, 0, 0.8);
-
-    span {
-      background-color: rgba(0, 0, 0, 0.8);
-    }
+  &:hover,
+  &:focus-within {
+    color: inherit;
   }
 `
 
@@ -56,6 +50,17 @@ const StyledNav = styled.nav`
     transform 750ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
   width: 60px;
   z-index: 100;
+
+  &:focus-within {
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+    transition: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
 `
 
 const LinkRow = styled.ul`
@@ -68,7 +73,7 @@ const LinkRow = styled.ul`
 function Nav({ isReady, links, visibilityArray }) {
   return (
     <NavContainer>
-      <StyledNav $isReady={isReady}>
+      <StyledNav aria-label="Projects" $isReady={isReady}>
         <LinkRow>
           {links.map((link, i) => (
             <LinkItem key={link.id} className="f7 ttu tracked">
