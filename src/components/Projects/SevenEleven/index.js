@@ -66,10 +66,10 @@ const SevenEleven = () => (
         alt="7-Eleven mobile application screens"
       />
       <div className="flex pr-asset">
-        <div className="img-wrap flex-auto mr3-ns mr4-l w-50-ns">
+        <div className="img-wrap flex-auto mr3-ns mr4-l w-100 w-50-ns">
           <LottieNoSSR loadData={loadLauncher} aspectRatio="784 / 1044" />
         </div>
-        <div className="img-wrap flex-auto ml3-ns ml4-l w-50-ns">
+        <div className="img-wrap flex-auto ml3-ns ml4-l w-100 w-50-ns">
           <Image
             image={sevenelevenCol2Alt}
             alt="7-Eleven mobile rewards screen"
