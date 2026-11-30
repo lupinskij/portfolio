@@ -1,0 +1,72 @@
+import React, { useEffect } from 'react'
+import Header from 'components/Header'
+import AMC from 'components/Projects/AMC'
+import SevenEleven from 'components/Projects/SevenEleven'
+import Peddle from 'components/Projects/Peddle'
+import Footer from 'components/Footer'
+import Hero from 'components/Hero'
+import Layout from 'components/Layout'
+import ScrollSection from 'components/ScrollSection'
+import SEO from 'components/SEO'
+import UnderArmour from 'components/Projects/UnderArmour'
+import NavController from 'components/Nav/NavController'
+
+import Lenis from 'lenis'
+
+const IndexPage = () => {
+  useEffect(() => {
+    const lenis = new Lenis({
+      autoRaf: true,
+      autoToggle: true,
+      anchors: true,
+      allowNestedScroll: true,
+      naiveDimensions: true,
+      stopInertiaOnNavigate: true,
+    })
+
+    return () => {
+      lenis.destroy()
+    }
+  }, [])
+
+  return (
+    <Layout>
+      <SEO
+        title="Jeff Lupinski — Digital Designer"
+        keywords={[
+          `Jeff Lupinski`,
+          `Designer`,
+          `Colorado`,
+          `UX`,
+          `UI`,
+          `Digital Products`,
+          `Digital Experiences`,
+          `Interfaces`,
+          `Interaction`,
+          `Design Direction`,
+          `Art Direction`,
+          `Creative Direction`,
+        ]}
+      />
+      <Header />
+      <Hero title="Independent Designer and Art Director currently living in Denver, Colorado." />
+      <NavController>
+        <ScrollSection>
+          <AMC />
+        </ScrollSection>
+        <ScrollSection>
+          <SevenEleven />
+        </ScrollSection>
+        <ScrollSection>
+          <Peddle />
+        </ScrollSection>
+        <ScrollSection>
+          <UnderArmour />
+        </ScrollSection>
+      </NavController>
+      <Footer />
+    </Layout>
+  )
+}
+
+export default IndexPage
