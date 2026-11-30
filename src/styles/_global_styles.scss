@@ -1,3 +1,5 @@
+@use './variables' as *;
+
 html.lenis,
 html.lenis body {
   height: auto;
@@ -59,8 +61,8 @@ html.lenis body {
 
 .pr-header {
   display: grid;
-  grid-column-gap: 16px;
-  grid-row-gap: 0;
+  column-gap: 16px;
+  row-gap: 0;
   grid-template-columns: repeat(12, 1fr);
   grid-template-rows: 1fr;
 }
@@ -69,19 +71,19 @@ html.lenis body {
   display: grid;
   grid-auto-columns: 1fr;
   grid-auto-flow: row;
-  grid-column-gap: 1.8rem;
-  grid-row-gap: 4rem;
+  column-gap: 1.8rem;
+  row-gap: 4rem;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto auto;
 
   @media (min-width: 40em) {
-    grid-column-gap: 6rem;
-    grid-row-gap: 10rem;
+    column-gap: 6rem;
+    row-gap: 10rem;
   }
 
   @media (min-width: 64em) {
-    grid-column-gap: 10rem;
-    grid-row-gap: 10rem;
+    column-gap: 10rem;
+    row-gap: 10rem;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
   }
 }
@@ -160,6 +162,10 @@ html.lenis body {
     font-size: 5.5vw;
     line-height: 0.5;
   }
+}
+
+.txt-wrap {
+  position: relative;
 }
 
 .txt {
@@ -340,6 +346,14 @@ html.lenis body {
   overflow: hidden;
 }
 
+.project-image-spaced {
+  margin: 11vw 0 0;
+
+  @media (max-width: 767px) {
+    margin: 50px 0 0;
+  }
+}
+
 .grain {
   display: block;
   overflow: hidden;
@@ -347,7 +361,7 @@ html.lenis body {
 
   &::after {
     animation: grain 8s steps(10) infinite;
-    background: url(~styles/images/noise.png);
+    background: url(./images/noise.png);
     content: '';
     display: block;
     height: 300%;

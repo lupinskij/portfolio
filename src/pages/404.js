@@ -1,6 +1,8 @@
 import React from 'react'
 
-import { Layout, SEO, FourOhFour } from 'components'
+import Layout from 'components/Layout'
+import SEO from 'components/SEO'
+import FourOhFour from 'components/FourOhFour'
 
 const NotFoundPage = () => (
   <Layout>

@@ -1,29 +1,19 @@
 import React from 'react'
-import styled from 'styled-components'
-import { Image } from 'components'
-import ImageQuery from './ImageQuery'
-
-const StyledImage = styled(props => <Image {...props} />)`
-  margin: 11vw 0 0;
-
-  @media (max-width: 767px) {
-    margin: 50px 0 0;
-  }
-`
+import Image from 'components/Image'
+import amcTelevision from 'images/amc-television.png'
+import amcScreens from 'images/amc-screens.png'
+import amcTv from 'images/amc-tv.png'
+import amcMobile from 'images/amc-mobile.png'
+import amcMock from 'images/amc-mock.png'
 
 const AMC = () => (
   <div className="project pl5-l">
-    <ImageQuery>
-      {({ imageOne }) => [
-        <Image
-          key="AMC Hero"
-          image={imageOne.childImageSharp}
-          type="fluid"
-          className="banner-wrap"
-          alt="AMC web screens"
-        />,
-      ]}
-    </ImageQuery>
+    <Image
+      image={amcTelevision}
+      loading="eager"
+      className="banner-wrap"
+      alt="AMC web screens"
+    />
     <div className="wrap-pres">
       <h6 className="f5 fw5 tracked p-break">
         001 &nbsp; &nbsp; &nbsp; AMC Premiere
@@ -61,38 +51,22 @@ const AMC = () => (
       </div>
     </div>
     <div className="block wrap-single">
-      <ImageQuery>
-        {({ imageTwo, imageThree, imageFour, imageFive }) => [
-          <Image
-            key="AMC Mast"
-            image={imageTwo.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="AMC OTT screens"
-          />,
-          <StyledImage
-            key="AMC TV"
-            image={imageThree.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="AMC OTT screens"
-          />,
-          <StyledImage
-            key="AMC Mobile"
-            image={imageFour.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="AMC mobile screens"
-          />,
-          <StyledImage
-            key="AMC Mock"
-            image={imageFive.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="AMC OTT screens"
-          />,
-        ]}
-      </ImageQuery>
+      <Image image={amcScreens} className="img-wrap" alt="AMC OTT screens" />
+      <Image
+        image={amcTv}
+        className="img-wrap project-image-spaced"
+        alt="AMC OTT screens"
+      />
+      <Image
+        image={amcMobile}
+        className="img-wrap project-image-spaced"
+        alt="AMC mobile screens"
+      />
+      <Image
+        image={amcMock}
+        className="img-wrap project-image-spaced"
+        alt="AMC OTT screens"
+      />
     </div>
   </div>
 )

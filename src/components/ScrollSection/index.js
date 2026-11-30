@@ -1,8 +1,8 @@
 import React from 'react'
 import PropTypes from 'prop-types'
-import { useScrollPercentage } from 'hooks'
+import useScrollPercentage from 'hooks/useScrollPercentage'
 
-function ScrollSection({ children, id, updateVisibility }) {
+function ScrollSection({ children, id = '', updateVisibility }) {
   const [scrollRef, scrollPercentage] = useScrollPercentage()
 
   // Update the parent each time the scroll percentage updates
@@ -29,11 +29,6 @@ ScrollSection.propTypes = {
   children: PropTypes.any,
   id: PropTypes.string,
   updateVisibility: PropTypes.func,
-}
-
-ScrollSection.defaultProps = {
-  children: null,
-  id: '',
 }
 
 export default ScrollSection

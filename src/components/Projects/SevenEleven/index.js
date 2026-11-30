@@ -1,52 +1,20 @@
 import React from 'react'
-import styled from 'styled-components'
-import { Image } from 'components'
-import ImageQuery from './ImageQuery'
+import Image from 'components/Image'
+import sevenelevenCheckout from 'images/seveneleven-checkout.png'
+import sevenelevenScreens from 'images/seveneleven-screens.png'
+import sevenelevenRobot from 'images/seveneleven-robot.png'
+import sevenelevenSystem from 'images/seveneleven-system.png'
+import sevenelevenCol2Alt from 'images/seveneleven-col2-alt.png'
 
 import LottieNoSSR from './LottieNoSSR'
-import heroData from './lotties/heroyellow'
-import robotData from './lotties/robot'
-import launcherData from './lotties/launcher'
-
-const StyledImage = styled(props => <Image {...props} />)`
-  margin: 11vw 0 0;
-
-  @media (max-width: 767px) {
-    margin: 50px 0 0;
-  }
-`
-
-const heroOptions = {
-  loop: true,
-  autoplay: true,
-  animationData: heroData,
-  rendererSettings: {
-    preserveAspectRatio: 'xMidYMid slice',
-  },
-}
-
-const robotOptions = {
-  loop: true,
-  autoplay: true,
-  animationData: robotData,
-  rendererSettings: {
-    preserveAspectRatio: 'xMidYMid slice',
-  },
-}
-
-const launcherOptions = {
-  loop: true,
-  autoplay: true,
-  animationData: launcherData,
-  rendererSettings: {
-    preserveAspectRatio: 'xMidYMid slice',
-  },
-}
+const loadHero = () => import('./lotties/heroyellow.json')
+const loadRobot = () => import('./lotties/robot.json')
+const loadLauncher = () => import('./lotties/launcher.json')
 
 const SevenEleven = () => (
   <div className="project pl5-l">
     <div className="banner-wrap">
-      <LottieNoSSR options={heroOptions} />
+      <LottieNoSSR loadData={loadHero} aspectRatio="1600 / 1200" />
     </div>
     <div className="wrap-pres">
       <h6 className="f5 fw5 tracked p-break">
@@ -92,32 +60,20 @@ const SevenEleven = () => (
       </div>
     </div>
     <div className="block wrap-single">
-      <ImageQuery>
-        {({ imageTwo }) => [
-          <Image
-            key="SevenEleven Mast"
-            image={imageTwo.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="7-Eleven mobile application screens"
-          />,
-        ]}
-      </ImageQuery>
+      <Image
+        image={sevenelevenScreens}
+        className="img-wrap"
+        alt="7-Eleven mobile application screens"
+      />
       <div className="flex pr-asset">
         <div className="img-wrap flex-auto mr3-ns mr4-l w-50-ns">
-          <LottieNoSSR options={launcherOptions} />
+          <LottieNoSSR loadData={loadLauncher} aspectRatio="784 / 1044" />
         </div>
         <div className="img-wrap flex-auto ml3-ns ml4-l w-50-ns">
-          <ImageQuery>
-            {({ imageSeven }) => [
-              <Image
-                key="SevenEleven TV"
-                image={imageSeven.childImageSharp}
-                type="fluid"
-                alt="7-Eleven mobile rewards screen"
-              />,
-            ]}
-          </ImageQuery>
+          <Image
+            image={sevenelevenCol2Alt}
+            alt="7-Eleven mobile rewards screen"
+          />
         </div>
       </div>
       <div className="pr-asset pr-video-wrap overflow-hidden relative">
@@ -131,43 +87,25 @@ const SevenEleven = () => (
         />
       </div>
       <div className="relative">
-        <ImageQuery>
-          {({ imageThree }) => [
-            <StyledImage
-              key="SevenEleven TV"
-              image={imageThree.childImageSharp}
-              type="fluid"
-              className="img-wrap"
-              alt="7-Eleven mobile application screens"
-            />,
-          ]}
-        </ImageQuery>
+        <Image
+          image={sevenelevenRobot}
+          className="img-wrap project-image-spaced"
+          alt="7-Eleven mobile application screens"
+        />
         <div className="seveneleven-robot">
-          <LottieNoSSR options={robotOptions} />
+          <LottieNoSSR loadData={loadRobot} aspectRatio="590 / 564" />
         </div>
       </div>
-      <ImageQuery>
-        {({ imageOne }) => [
-          <StyledImage
-            key="SevenEleven Mock"
-            image={imageOne.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="7-Eleven mobile design system"
-          />,
-        ]}
-      </ImageQuery>
-      <ImageQuery>
-        {({ imageFive }) => [
-          <StyledImage
-            key="SevenEleven Mock"
-            image={imageFive.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="7-Eleven mobile design system"
-          />,
-        ]}
-      </ImageQuery>
+      <Image
+        image={sevenelevenCheckout}
+        className="img-wrap project-image-spaced"
+        alt="7-Eleven mobile design system"
+      />
+      <Image
+        image={sevenelevenSystem}
+        className="img-wrap project-image-spaced"
+        alt="7-Eleven mobile design system"
+      />
     </div>
   </div>
 )

@@ -46,12 +46,13 @@ const StyledNav = styled.nav`
   height: 100vh;
   justify-content: center;
   left: 0;
-  opacity: ${({ isReady }) => (isReady ? 1 : 0)};
-  pointer-events: ${({ isReady }) => (isReady ? 'initial' : 'none')};
+  opacity: ${({ $isReady }) => ($isReady ? 1 : 0)};
+  pointer-events: ${({ $isReady }) => ($isReady ? 'initial' : 'none')};
   position: sticky;
   top: 0;
-  transform: translateY(${({ isReady }) => (isReady ? 0 : -30)}px);
-  transition: opacity 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
+  transform: translateY(${({ $isReady }) => ($isReady ? 0 : -30)}px);
+  transition:
+    opacity 500ms cubic-bezier(0.25, 0.46, 0.45, 0.94),
     transform 750ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
   width: 60px;
   z-index: 100;
@@ -67,7 +68,7 @@ const LinkRow = styled.ul`
 function Nav({ isReady, links, visibilityArray }) {
   return (
     <NavContainer>
-      <StyledNav isReady={isReady}>
+      <StyledNav $isReady={isReady}>
         <LinkRow>
           {links.map((link, i) => (
             <LinkItem key={link.id} className="f7 ttu tracked">
@@ -91,7 +92,5 @@ Nav.propTypes = {
   ),
   visibilityArray: PropTypes.arrayOf(PropTypes.number),
 }
-
-Nav.defaultProps = {}
 
 export default Nav

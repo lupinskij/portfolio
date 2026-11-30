@@ -1,7 +1,7 @@
-import { Link } from 'gatsby'
+import Link from 'next/link'
 import React from 'react'
 import styled from 'styled-components'
-import { Image } from 'components'
+import Image from 'components/Image'
 
 import giphy from './images/giphy.gif'
 import screen from './images/screen.png'
@@ -20,13 +20,13 @@ const StyledTitle = styled.h1`
   z-index: 999;
 `
 
-const StyledImage = styled(props => <Image {...props} />)`
+const StyledImage = styled(Image)`
   height: 100%;
   width: 100%;
 `
 
 const StyledScreen = styled.div`
-  background-image: url(${screen});
+  background-image: url(${screen.src});
   background-repeat: repeat;
   background-position: left top;
   display: block;
@@ -38,7 +38,7 @@ const StyledScreen = styled.div`
   z-index: 1;
 `
 
-const FourOhFour = props => (
+const FourOhFour = () => (
   <div className="h-100 min-vh-100 pt6 pb5 relative">
     <div className="wrap-single">
       <div className="relative overflow-hidden">
@@ -47,12 +47,12 @@ const FourOhFour = props => (
         </StyledTitle>
         <StyledWrap>
           <StyledScreen />
-          <StyledImage image={giphy} alt="404: Not Found" {...props} />
+          <StyledImage image={giphy.src} alt="404: Not Found" />
         </StyledWrap>
       </div>
       <div className="tc pt5">
         <Link
-          to="/"
+          href="/"
           className="f6 fw6 link dim ba br1 ph4 pv3 dib nowrap center black"
         >
           Back to Home

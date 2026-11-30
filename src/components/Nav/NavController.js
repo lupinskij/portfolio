@@ -49,7 +49,7 @@ function NavController({ children }) {
       {React.Children.map(children, (el, i) =>
         React.cloneElement(el, {
           id: links[i].id,
-          updateVisibility: percentage => handleVisibility(percentage, i),
+          updateVisibility: (percentage) => handleVisibility(percentage, i),
         })
       )}
     </NavWrapper>
@@ -59,7 +59,5 @@ function NavController({ children }) {
 NavController.propTypes = {
   children: PropTypes.array.isRequired,
 }
-
-NavController.defaultProps = {}
 
 export default NavController

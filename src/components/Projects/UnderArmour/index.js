@@ -1,29 +1,18 @@
 import React from 'react'
-import styled from 'styled-components'
-import { Image } from 'components'
-import ImageQuery from './ImageQuery'
-
-const StyledImage = styled(props => <Image {...props} />)`
-  margin: 11vw 0 0;
-
-  @media (max-width: 767px) {
-    margin: 50px 0 0;
-  }
-`
+import Image from 'components/Image'
+import underarmourScreens from 'images/underarmour-screens.png'
+import underarmourImage from 'images/underarmour-image.png'
+import underarmourUsers from 'images/underarmour-users.png'
+import underarmourWebShot from 'images/underarmour-web-shot.png'
+import underarmourWires from 'images/underarmour-wires.png'
 
 const UnderArmour = () => (
   <div className="project pl5-l">
-    <ImageQuery>
-      {({ imageOne }) => [
-        <Image
-          key="UA Hero"
-          image={imageOne.childImageSharp}
-          type="fluid"
-          className="banner-wrap"
-          alt="Under Armour web screens"
-        />,
-      ]}
-    </ImageQuery>
+    <Image
+      image={underarmourScreens}
+      className="banner-wrap"
+      alt="Under Armour web screens"
+    />
     <div className="wrap-pres">
       <h6 className="f5 fw5 tracked p-break">
         004 &nbsp; &nbsp; &nbsp; Under Armour
@@ -63,38 +52,26 @@ const UnderArmour = () => (
       </div>
     </div>
     <div className="block wrap-single">
-      <ImageQuery>
-        {({ imageTwo, imageThree, imageFour, imageFive }) => [
-          <Image
-            key="UA Mast"
-            image={imageTwo.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Under Armour web screens"
-          />,
-          <StyledImage
-            key="UA Users"
-            image={imageThree.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Under Armour web screens"
-          />,
-          <StyledImage
-            key="UA Wires"
-            image={imageFive.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Under Armour web screens"
-          />,
-          <StyledImage
-            key="UA Web"
-            image={imageFour.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Under Armour web screens"
-          />,
-        ]}
-      </ImageQuery>
+      <Image
+        image={underarmourImage}
+        className="img-wrap"
+        alt="Under Armour web screens"
+      />
+      <Image
+        image={underarmourUsers}
+        className="img-wrap project-image-spaced"
+        alt="Under Armour web screens"
+      />
+      <Image
+        image={underarmourWires}
+        className="img-wrap project-image-spaced"
+        alt="Under Armour web screens"
+      />
+      <Image
+        image={underarmourWebShot}
+        className="img-wrap project-image-spaced"
+        alt="Under Armour web screens"
+      />
     </div>
   </div>
 )

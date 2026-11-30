@@ -1,29 +1,18 @@
 import React from 'react'
-import styled from 'styled-components'
-import { Image } from 'components'
-import ImageQuery from './ImageQuery'
-
-const StyledImage = styled(props => <Image {...props} />)`
-  margin: 11vw 0 0;
-
-  @media (max-width: 767px) {
-    margin: 50px 0 0;
-  }
-`
+import Image from 'components/Image'
+import peddleHeroToy from 'images/peddle-hero-toy.png'
+import peddleMobile from 'images/peddle-mobile.png'
+import peddlePickup from 'images/peddle-pickup.png'
+import peddleLibrary from 'images/peddle-library.png'
+import peddleSystem from 'images/peddle-system.png'
 
 const Peddle = () => (
   <div className="project pl5-l">
-    <ImageQuery>
-      {({ imageOne }) => [
-        <Image
-          key="Peddle Hero"
-          image={imageOne.childImageSharp}
-          type="fluid"
-          className="banner-wrap"
-          alt="Peddle hero screens"
-        />,
-      ]}
-    </ImageQuery>
+    <Image
+      image={peddleHeroToy}
+      className="banner-wrap"
+      alt="Peddle hero screens"
+    />
     <div className="wrap-pres">
       <h6 className="f5 fw5 tracked p-break">
         003 &nbsp; &nbsp; &nbsp; Peddle
@@ -84,38 +73,26 @@ const Peddle = () => (
           playsInline
         />
       </div>
-      <ImageQuery>
-        {({ imageFour, imageFive, imageSix, imageSeven }) => [
-          <StyledImage
-            key="Peddle Mobile"
-            image={imageFour.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Peddle mobile screens"
-          />,
-          <StyledImage
-            key="Peddle Device"
-            image={imageFive.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Peddle mobile pickup screen"
-          />,
-          <StyledImage
-            key="Peddle Library"
-            image={imageSix.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Peddle design library"
-          />,
-          <StyledImage
-            key="Peddle System"
-            image={imageSeven.childImageSharp}
-            type="fluid"
-            className="img-wrap"
-            alt="Peddle design system"
-          />,
-        ]}
-      </ImageQuery>
+      <Image
+        image={peddleMobile}
+        className="img-wrap project-image-spaced"
+        alt="Peddle mobile screens"
+      />
+      <Image
+        image={peddlePickup}
+        className="img-wrap project-image-spaced"
+        alt="Peddle mobile pickup screen"
+      />
+      <Image
+        image={peddleLibrary}
+        className="img-wrap project-image-spaced"
+        alt="Peddle design library"
+      />
+      <Image
+        image={peddleSystem}
+        className="img-wrap project-image-spaced"
+        alt="Peddle design system"
+      />
     </div>
   </div>
 )

@@ -2,8 +2,8 @@
   font-display: auto;
   font-family: 'NM';
   src:
-    url('~styles/fonts/NM-400.woff2') format('woff2'),
-    url('~styles/fonts/NM-400.woff') format('woff');
+    url('./fonts/NM-400.woff2') format('woff2'),
+    url('./fonts/NM-400.woff') format('woff');
   font-weight: 400;
 }
 
@@ -11,8 +11,8 @@
   font-display: auto;
   font-family: 'NM';
   src:
-    url('~styles/fonts/NM-500.woff2') format('woff2'),
-    url('~styles/fonts/NM-500.woff') format('woff');
+    url('./fonts/NM-500.woff2') format('woff2'),
+    url('./fonts/NM-500.woff') format('woff');
   font-weight: 500;
 }
 
@@ -20,8 +20,8 @@
   font-display: auto;
   font-family: 'NM';
   src:
-    url('~styles/fonts/NM-600.woff2') format('woff2'),
-    url('~styles/fonts/NM-600.woff') format('woff');
+    url('./fonts/NM-600.woff2') format('woff2'),
+    url('./fonts/NM-600.woff') format('woff');
   font-weight: 600;
 }
 
@@ -29,7 +29,7 @@
   font-display: auto;
   font-family: 'NM';
   src:
-    url('~styles/fonts/NM-700.woff2') format('woff2'),
-    url('~styles/fonts/NM-700.woff') format('woff');
+    url('./fonts/NM-700.woff2') format('woff2'),
+    url('./fonts/NM-700.woff') format('woff');
   font-weight: 700;
 }

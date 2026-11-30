@@ -1,33 +1,14 @@
-import { Link } from 'gatsby'
+import Link from 'next/link'
 import React from 'react'
 import styled from 'styled-components'
+import Image from 'components/Image'
 
-import logo1 from './images/logo-1.svg'
-import logo2 from './images/logo-2.svg'
-import logo3 from './images/logo-3.svg'
-import logo4 from './images/logo-4.svg'
-import logo5 from './images/logo-5.svg'
-
-import logo6 from './images/logo-6.svg'
-import logo7 from './images/logo-7.svg'
-import logo8 from './images/logo-8.svg'
-import logo9 from './images/logo-9.svg'
-import logo10 from './images/logo-10.svg'
-
-import logo11 from './images/logo-11.svg'
-import logo12 from './images/logo-12.svg'
-import logo13 from './images/logo-13.svg'
-import logo14 from './images/logo-14.svg'
-import logo15 from './images/logo-15.svg'
-
-import { Image } from 'components'
-
-const StyledImage = styled(props => <Image {...props} />)`
+const StyledImage = styled(Image)`
   margin: 0;
   max-width: 100%;
 `
 
-const Footer = props => (
+const Footer = () => (
   <footer id="about" className="footer bg-black">
     <div className="footer-intro mw-100 mw8-m center">
       <h3 className="f7 fw5 ttu tracked p-break white-70 mt6 pa2">
@@ -117,51 +98,51 @@ const Footer = props => (
 
     <section className="grid ph3 ph4-m ph5-l mw9-l center pt5 pb6-l ph2-ns mb6 o-50">
       <div>
-        <StyledImage image={logo5} alt="Marriott Bonvoy" {...props} />
+        <StyledImage image="/client-logos/logo-5.svg" alt="Marriott Bonvoy" />
       </div>
       <div>
-        <StyledImage image={logo14} alt="Nike" {...props} />
+        <StyledImage image="/client-logos/logo-14.svg" alt="Nike" />
       </div>
       <div>
-        <StyledImage image={logo11} alt="Google" {...props} />
+        <StyledImage image="/client-logos/logo-11.svg" alt="Google" />
       </div>
       <div>
-        <StyledImage image={logo7} alt="Taco Bell" {...props} />
+        <StyledImage image="/client-logos/logo-7.svg" alt="Taco Bell" />
       </div>
       <div>
-        <StyledImage image={logo3} alt="Specialized" {...props} />
-      </div>
-
-      <div>
-        <StyledImage image={logo2} alt="Salesforce" {...props} />
-      </div>
-      <div>
-        <StyledImage image={logo8} alt="AT&T" {...props} />
-      </div>
-      <div>
-        <StyledImage image={logo6} alt="Apple" {...props} />
-      </div>
-      <div>
-        <StyledImage image={logo1} alt="Meta" {...props} />
-      </div>
-      <div>
-        <StyledImage image={logo15} alt="CVS" {...props} />
+        <StyledImage image="/client-logos/logo-3.svg" alt="Specialized" />
       </div>
 
       <div>
-        <StyledImage image={logo12} alt="Chubb" {...props} />
+        <StyledImage image="/client-logos/logo-2.svg" alt="Salesforce" />
       </div>
       <div>
-        <StyledImage image={logo4} alt="Under Armour" {...props} />
+        <StyledImage image="/client-logos/logo-8.svg" alt="AT&T" />
       </div>
       <div>
-        <StyledImage image={logo10} alt="PayPal" {...props} />
+        <StyledImage image="/client-logos/logo-6.svg" alt="Apple" />
       </div>
       <div>
-        <StyledImage image={logo13} alt="Epic Games" {...props} />
+        <StyledImage image="/client-logos/logo-1.svg" alt="Meta" />
       </div>
       <div>
-        <StyledImage image={logo9} alt="YouTube" {...props} />
+        <StyledImage image="/client-logos/logo-15.svg" alt="CVS" />
+      </div>
+
+      <div>
+        <StyledImage image="/client-logos/logo-12.svg" alt="Chubb" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-4.svg" alt="Under Armour" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-10.svg" alt="PayPal" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-13.svg" alt="Epic Games" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-9.svg" alt="YouTube" />
       </div>
     </section>
 
@@ -239,7 +220,7 @@ const Footer = props => (
               />
             </svg>
           </i>
-          <Link to="/" className="white trans-link" data-color="light">
+          <Link href="/" className="white trans-link" data-color="light">
             Back to top
           </Link>
         </div>

@@ -1,7 +1,22 @@
-@import './fonts.scss';
-@import './variables.scss'; // Must appear before tachyons.scss
-@import '~tachyons-sass/tachyons.scss';
-@import './global_styles';
+@use './fonts';
+@use './variables' as *;
+@use 'tachyons-sass/tachyons' with (
+  $sans-serif: $sans-serif,
+  $line-height-title: $line-height-title,
+  $line-height-copy: $line-height-copy,
+  $black: $black,
+  $white: $white,
+  $near-white: $near-white,
+  $gray: $gray,
+  $mid-gray: $mid-gray,
+  $dark-gray: $dark-gray,
+  $light-gray: $light-gray,
+  $black-80: $black-80,
+  $black-70: $black-70,
+  $white-60: $white-60,
+  $white-40: $white-40
+);
+@use './global_styles';
 
 html,
 body {

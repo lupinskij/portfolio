@@ -1,8 +1,8 @@
-import React, { useState, useEffect } from 'react'
 import PropTypes from 'prop-types'
 import styled from 'styled-components'
 
-import { SplitText } from './SplitText'
+import { SplitText } from '../SplitText'
+import useWindowLoaded from 'hooks/useWindowLoaded'
 import { motion } from 'framer-motion'
 
 const StyledLoader = styled.div`
@@ -39,20 +39,7 @@ const text = {
 }
 
 function Loader({ title }) {
-  const [isLoaded, setIsLoaded] = useState(false)
-
-  useEffect(() => {
-    const handleLoad = () => {
-      setIsLoaded(true)
-    }
-
-    if (document.readyState === 'complete') {
-      setIsLoaded(true)
-    } else {
-      window.addEventListener('load', handleLoad)
-      return () => window.removeEventListener('load', handleLoad)
-    }
-  }, [])
+  const isLoaded = useWindowLoaded()
 
   return (
     <StyledLoader className="fixed absolute--fill w-100 z-max">
@@ -67,7 +54,7 @@ function Loader({ title }) {
         }}
       >
         <motion.div
-          class="ph4 ph5-l"
+          className="ph4 ph5-l"
           style={name}
           initial={{ transform: 'translate(0, 0)' }}
           animate={isLoaded ? { transform: 'translate(0, 0)' } : {}}
@@ -87,7 +74,7 @@ function Loader({ title }) {
                 initial={{ y: '100%', opacity: 1 }}
                 animate="visible"
                 variants={{
-                  visible: i => ({
+                  visible: (i) => ({
                     y: 0,
                     opacity: 1,
                     transition: {

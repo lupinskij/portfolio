@@ -4,10 +4,7 @@ node_modules
 yarn-error.log
 
 # Build directory
-/public
+/.next
 .DS_Store
-
-# Using yarn so ignore npm lock file
-package-lock.json
 
 .env

@@ -4,7 +4,7 @@ export default function useScrollPercentage() {
   const scrollRef = useRef(null)
   const [scrollPercentage, setScrollPercentage] = useState(NaN)
 
-  const reportScroll = e => {
+  const reportScroll = (e) => {
     setScrollPercentage(getScrollPercentage(scrollRef.current))
   }
 

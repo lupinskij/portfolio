@@ -1,32 +1,19 @@
-import React, { useState, useEffect } from 'react'
 import PropTypes from 'prop-types'
 
-import { SplitText } from './SplitText'
+import { SplitText } from '../SplitText'
+import useWindowLoaded from 'hooks/useWindowLoaded'
 import { motion } from 'framer-motion'
 
 function Hero({ title }) {
-  const [isLoaded, setIsLoaded] = useState(false)
-
-  useEffect(() => {
-    const handleLoad = () => {
-      setIsLoaded(true)
-    }
-
-    if (document.readyState === 'complete') {
-      setIsLoaded(true)
-    } else {
-      window.addEventListener('load', handleLoad)
-      return () => window.removeEventListener('load', handleLoad)
-    }
-  }, [])
+  const isLoaded = useWindowLoaded()
 
   return (
     <div>
       {isLoaded && (
         <motion.div
-          class="flex flex-column justify-center justify-end-ns relative mw-100 mw8-m w-two-thirds-l pl4 pl5-l pr4 pr0-l pv6"
+          className="flex flex-column justify-center justify-end-ns relative mw-100 mw8-m w-two-thirds-l pl4 pl5-l pr4 pr0-l pv6"
           initial={{ minHeight: '100vh' }}
-          animate={isLoaded ? { minHeight: '90vh' } : {}}
+          animate={{ minHeight: '90vh' }}
           transition={{
             duration: 1,
             delay: 1.5,
@@ -34,15 +21,16 @@ function Hero({ title }) {
           }}
         >
           <motion.div
-            class="hero-text"
+            className="hero-text"
             initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
           >
             <SplitText
+              wrapperClassName="txt-wrap"
               initial={{ y: '100%', opacity: 1 }}
               animate="visible"
               variants={{
-                visible: i => ({
+                visible: (i) => ({
                   y: 0,
                   opacity: 1,
                   transition: {
@@ -57,15 +45,16 @@ function Hero({ title }) {
             </SplitText>
           </motion.div>
           <motion.div
-            class="subtext flex items-center mt3 mt4-l"
+            className="subtext flex items-center mt3 mt4-l"
             initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
           >
             <SplitText
+              wrapperClassName="txt-wrap"
               initial={{ y: '100%', opacity: 1 }}
               animate="visible"
               variants={{
-                visible: i => ({
+                visible: (i) => ({
                   y: 0,
                   opacity: 1,
                   transition: {
