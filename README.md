@@ -11,8 +11,8 @@ npm ci
 npm run dev
 ```
 
-→ http://localhost:3000
+⮑ http://localhost:3000
 
 ## Production
 
-Run `npm run build`
+`npm run build`
