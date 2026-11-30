@@ -7,7 +7,10 @@ import giphy from './images/giphy.gif'
 import screen from './images/screen.png'
 
 const StyledWrap = styled.div`
+  border-radius: 10px;
   font-size: 0;
+  overflow: hidden;
+  position: relative;
 `
 
 const StyledTitle = styled.h1`
@@ -39,10 +42,10 @@ const StyledScreen = styled.div`
 `
 
 const FourOhFour = () => (
-  <div className="h-100 min-vh-100 pt6 pb5 relative">
+  <div className="h-100 min-vh-100 pt6 mt3 pb5 relative">
     <div className="wrap-single">
       <div className="relative overflow-hidden">
-        <StyledTitle className="sans-serif">
+        <StyledTitle className="fw6 tracked-tighten">
           Page not found &nbsp; :(
         </StyledTitle>
         <StyledWrap>
@@ -51,13 +54,13 @@ const FourOhFour = () => (
         </StyledWrap>
       </div>
       <div className="tc pt5">
-        <Link
-          href="/"
-          className="f6 fw6 link dim ba br1 ph4 pv3 dib nowrap center black"
-        >
+        <Link href="/" className="f6 fw5 link dim ba ph3 pv2 dib nowrap black">
           Back to Home
         </Link>
       </div>
+    </div>
+    <div className="f6 fw5 tc tracked lh-double">
+      Jeff Lupinski &copy; {new Date().getFullYear()}. All Rights Reserved.
     </div>
   </div>
 )

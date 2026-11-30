@@ -72,11 +72,10 @@ const Footer = () => (
         </div>
         <div className="fl w-100 w-25-ns pa2">
           <p className="white mb1 ma0-ns">
-            With over a decade of experience crafting user-centered digital
-            experiences for global brands, product design has been the core of
-            my career. Specializing in combining both aesthetics and
-            functionality, I enjoy creating solutions for problems of
-            all&nbsp;sizes.
+            With over a decade of experience partnering alongside start-ups and
+            global brands, product design has been the core of my career.
+            Specializing in combining both aesthetics and functionality, I enjoy
+            creating solutions for problems of all&nbsp;sizes.
           </p>
         </div>
         <div className="fl w-100 w-25-ns pa2">
