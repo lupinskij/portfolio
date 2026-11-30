@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+@use './variables' as *;
+
+>>>>>>> 60c6a55 (Migrate NextJS)
 html.lenis,
 html.lenis body {
   height: auto;
@@ -59,8 +64,13 @@ html.lenis body {
 
 .pr-header {
   display: grid;
+<<<<<<< HEAD
   grid-column-gap: 16px;
   grid-row-gap: 0;
+=======
+  column-gap: 16px;
+  row-gap: 0;
+>>>>>>> 60c6a55 (Migrate NextJS)
   grid-template-columns: repeat(12, 1fr);
   grid-template-rows: 1fr;
 }
@@ -69,12 +79,18 @@ html.lenis body {
   display: grid;
   grid-auto-columns: 1fr;
   grid-auto-flow: row;
+<<<<<<< HEAD
   grid-column-gap: 1.8rem;
   grid-row-gap: 4rem;
+=======
+  column-gap: 1.8rem;
+  row-gap: 4rem;
+>>>>>>> 60c6a55 (Migrate NextJS)
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto auto;
 
   @media (min-width: 40em) {
+<<<<<<< HEAD
     grid-column-gap: 6rem;
     grid-row-gap: 10rem;
   }
@@ -82,6 +98,15 @@ html.lenis body {
   @media (min-width: 64em) {
     grid-column-gap: 10rem;
     grid-row-gap: 10rem;
+=======
+    column-gap: 6rem;
+    row-gap: 10rem;
+  }
+
+  @media (min-width: 64em) {
+    column-gap: 10rem;
+    row-gap: 10rem;
+>>>>>>> 60c6a55 (Migrate NextJS)
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
   }
 }
@@ -162,6 +187,13 @@ html.lenis body {
   }
 }
 
+<<<<<<< HEAD
+=======
+.txt-wrap {
+  position: relative;
+}
+
+>>>>>>> 60c6a55 (Migrate NextJS)
 .txt {
   letter-spacing: -0.01em;
   line-height: 1.1;
@@ -340,6 +372,17 @@ html.lenis body {
   overflow: hidden;
 }
 
+<<<<<<< HEAD
+=======
+.project-image-spaced {
+  margin: 11vw 0 0;
+
+  @media (max-width: 767px) {
+    margin: 50px 0 0;
+  }
+}
+
+>>>>>>> 60c6a55 (Migrate NextJS)
 .grain {
   display: block;
   overflow: hidden;
@@ -347,7 +390,11 @@ html.lenis body {
 
   &::after {
     animation: grain 8s steps(10) infinite;
+<<<<<<< HEAD
     background: url(~styles/images/noise.png);
+=======
+    background: url(./images/noise.png);
+>>>>>>> 60c6a55 (Migrate NextJS)
     content: '';
     display: block;
     height: 300%;

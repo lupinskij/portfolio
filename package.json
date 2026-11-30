@@ -4,6 +4,7 @@
   "private": true,
   "description": "Portfolio",
   "dependencies": {
+<<<<<<< HEAD
     "aphrodite": "^2.2.3",
     "classnames": "^2.5.1",
     "framer-motion": "^12.38.0",
@@ -34,10 +35,24 @@
     "react-with-styles-interface-aphrodite": "^6.0.1",
     "sass": "^1.98.0",
     "sharp": "^0.34.5",
+=======
+    "@react-spring/web": "^10.1.2",
+    "framer-motion": "^12.38.0",
+    "lenis": "^1.3.26",
+    "lottie-web": "^5.13.0",
+    "next": "^16.4.6",
+    "normalize.css": "^8.0.1",
+    "prop-types": "^15.8.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "sass": "^1.98.0",
+    "sharp": "^0.35.6",
+>>>>>>> 60c6a55 (Migrate NextJS)
     "styled-components": "^6.3.12",
     "tachyons-sass": "^4.9.3"
   },
   "scripts": {
+<<<<<<< HEAD
     "build": "gatsby build",
     "dev": "gatsby develop",
     "develop": "gatsby develop",
@@ -105,5 +120,36 @@
     "react-with-direction": {
       "react": "$react"
     }
+=======
+    "build": "next build --webpack",
+    "dev": "next dev --webpack",
+    "develop": "npm run dev",
+    "start": "next start",
+    "format": "prettier --write \"src/**/*.js\"",
+    "eslint": "eslint \"src/**/*.{js,jsx}\"",
+    "stylelint": "stylelint \"src/**/*.scss\"",
+    "lint": "npm run eslint && npm run stylelint",
+    "serve": "next start",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^16.5.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.10.1",
+    "stylelint": "^17.16.0",
+    "stylelint-config-recommended-scss": "^17.0.0"
+  },
+  "lint-staged": {
+    "src/**/*.{js,jsx,json,css}": "prettier --write"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+>>>>>>> 60c6a55 (Migrate NextJS)
   }
 }

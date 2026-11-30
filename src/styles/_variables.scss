@@ -1,0 +1,26 @@
+$sans-serif: 'NM', -apple-system, BlinkMacSystemFont,
+  'avenir next', avenir, helvetica, 'helvetica neue', ubuntu, roboto, noto,
+  'segoe ui', arial, sans-serif !default;
+$line-height-title: 1.33333 !default;
+$line-height-copy: 1.5 !default;
+$line-height-double: 2 !default;
+$black: #21201f !default;
+$white: #fff !default;
+$near-white: #f8f6f2 !default;
+$gray: #868e96 !default;
+$mid-gray: #dee2e6 !default;
+$dark-gray: #68717a !default;
+$light-gray: #f0f2f3 !default;
+
+$black-100: rgba(0, 0, 0, 1) !default;
+$black-80: rgba(0, 0, 0, 0.8) !default;
+$black-70: rgba(52, 58, 64, 0.7) !default;
+$white-60: rgba(255, 255, 255, 0.6) !default;
+$white-40: rgba(
+  255,
+  255,
+  255,
+  0.4
+) !default;
+
+$animation-function: cubic-bezier(0.5, 0, 0, 1);

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { Link } from 'gatsby'
 import React from 'react'
 import styled from 'styled-components'
@@ -23,11 +24,23 @@ import logo15 from './images/logo-15.svg'
 import { Image } from 'components'
 
 const StyledImage = styled(props => <Image {...props} />)`
+=======
+import Link from 'next/link'
+import React from 'react'
+import styled from 'styled-components'
+import Image from 'components/Image'
+
+const StyledImage = styled(Image)`
+>>>>>>> 60c6a55 (Migrate NextJS)
   margin: 0;
   max-width: 100%;
 `
 
+<<<<<<< HEAD
 const Footer = props => (
+=======
+const Footer = () => (
+>>>>>>> 60c6a55 (Migrate NextJS)
   <footer id="about" className="footer bg-black">
     <div className="footer-intro mw-100 mw8-m center">
       <h3 className="f7 fw5 ttu tracked p-break white-70 mt6 pa2">
@@ -117,6 +130,7 @@ const Footer = props => (
 
     <section className="grid ph3 ph4-m ph5-l mw9-l center pt5 pb6-l ph2-ns mb6 o-50">
       <div>
+<<<<<<< HEAD
         <StyledImage image={logo5} alt="Marriott Bonvoy" {...props} />
       </div>
       <div>
@@ -162,6 +176,53 @@ const Footer = props => (
       </div>
       <div>
         <StyledImage image={logo9} alt="YouTube" {...props} />
+=======
+        <StyledImage image="/client-logos/logo-5.svg" alt="Marriott Bonvoy" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-14.svg" alt="Nike" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-11.svg" alt="Google" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-7.svg" alt="Taco Bell" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-3.svg" alt="Specialized" />
+      </div>
+
+      <div>
+        <StyledImage image="/client-logos/logo-2.svg" alt="Salesforce" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-8.svg" alt="AT&T" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-6.svg" alt="Apple" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-1.svg" alt="Meta" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-15.svg" alt="CVS" />
+      </div>
+
+      <div>
+        <StyledImage image="/client-logos/logo-12.svg" alt="Chubb" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-4.svg" alt="Under Armour" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-10.svg" alt="PayPal" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-13.svg" alt="Epic Games" />
+      </div>
+      <div>
+        <StyledImage image="/client-logos/logo-9.svg" alt="YouTube" />
+>>>>>>> 60c6a55 (Migrate NextJS)
       </div>
     </section>
 
@@ -239,7 +300,11 @@ const Footer = props => (
               />
             </svg>
           </i>
+<<<<<<< HEAD
           <Link to="/" className="white trans-link" data-color="light">
+=======
+          <Link href="/" className="white trans-link" data-color="light">
+>>>>>>> 60c6a55 (Migrate NextJS)
             Back to top
           </Link>
         </div>
