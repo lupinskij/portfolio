@@ -36,7 +36,7 @@ const SevenEleven = () => (
       </p>
       <div className="flex">
         <div className="mr4 mr6-l">
-          <p className="f7 fw5 p-break ttu tracked">Role</p>
+          <p className="f7 fw5 p-break ttu tracked-loose o-50">Role</p>
           <ul className="f6 fw5 lh-double tracked">
             <li>Product Design</li>
             <li>Visual Design</li>
@@ -48,7 +48,7 @@ const SevenEleven = () => (
           </ul>
         </div>
         <div>
-          <p className="f7 fw5 p-break ttu tracked">Collaborators</p>
+          <p className="f7 fw5 p-break ttu tracked-loose o-50">Collaborators</p>
           <ul className="f6 fw5 lh-double tracked">
             <li>Steven Hanley</li>
             <li>Lee Simpson</li>

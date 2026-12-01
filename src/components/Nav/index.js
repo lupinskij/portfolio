@@ -15,11 +15,8 @@ const NavContainer = styled.div`
 `
 
 const LinkItem = styled.li`
-  color: rgba(0, 0, 0, 0.65);
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  color: rgba(33, 32, 31, 0.5);
   margin-left: 4em;
-  position: relative;
   transition: color 150ms cubic-bezier(0.39, 0.58, 0.57, 1);
   user-select: none;
   white-space: nowrap;
@@ -76,7 +73,7 @@ function Nav({ isReady, links, visibilityArray }) {
       <StyledNav aria-label="Projects" $isReady={isReady}>
         <LinkRow>
           {links.map((link, i) => (
-            <LinkItem key={link.id} className="f7 ttu tracked">
+            <LinkItem key={link.id} className="f7 fw5 ttu tracked-loose">
               <NavLink id={link.id} lineWidth={visibilityArray[i]}>
                 {link.name}
               </NavLink>

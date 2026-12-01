@@ -31,7 +31,7 @@ const UnderArmour = () => (
       </p>
       <div className="flex">
         <div className="mr4 mr6-l">
-          <p className="f7 fw5 p-break ttu tracked">Role</p>
+          <p className="f7 fw5 p-break ttu tracked-loose o-50">Role</p>
           <ul className="f6 fw5 lh-double tracked">
             <li>Visual Design</li>
             <li>UI / UX Design</li>
@@ -43,7 +43,7 @@ const UnderArmour = () => (
           </ul>
         </div>
         <div>
-          <p className="f7 fw5 p-break ttu tracked">Collaborators</p>
+          <p className="f7 fw5 p-break ttu tracked-loose o-50">Collaborators</p>
           <ul className="f6 fw5 lh-double tracked">
             <li>Amy Rubino</li>
             <li>Matt Rossi</li>

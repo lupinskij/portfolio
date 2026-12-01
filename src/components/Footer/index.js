@@ -11,8 +11,8 @@ const StyledImage = styled(Image)`
 const Footer = () => (
   <footer id="about" className="footer bg-black">
     <div className="footer-intro mw-100 mw8-m center">
-      <h3 className="f7 fw5 ttu tracked p-break white-70 mt6 pa2">
-        [000] Introduction
+      <h3 className="f5 fw5 tracked p-break white mt6 pa2">
+        000 &nbsp; &nbsp; &nbsp; Introduction
       </h3>
       <p className="footer-text white ws-normal normal mb0 mb4-ns pa2 fw5">
         I am a digital designer living in Denver, Colorado. With over a decade
@@ -24,7 +24,9 @@ const Footer = () => (
     <section className="footer-intro mw9 center ph3-ns f5 lh-extend tracked">
       <div className="cf ph2-ns">
         <div className="fl w-100 w-25-ns pa2">
-          <h3 className="f7 fw5 ttu lh-double white-70">Information</h3>
+          <h3 className="f7 fw5 ttu tracked-loose lh-double white-60">
+            Information
+          </h3>
         </div>
         <div className="fl w-100 w-25-ns pa2">
           <p className="white ma0">
@@ -68,7 +70,9 @@ const Footer = () => (
     <section className="footer-intro mw9 mb6-ns center ph3-ns f5 lh-extend tracked">
       <div className="cf ph2-ns">
         <div className="fl w-100 w-25-ns pa2">
-          <h3 className="f7 fw5 ttu lh-double white-70">Profile</h3>
+          <h3 className="f7 fw5 ttu tracked-loose lh-double white-60">
+            Profile
+          </h3>
         </div>
         <div className="fl w-100 w-25-ns pa2">
           <p className="white mb1 ma0-ns">
